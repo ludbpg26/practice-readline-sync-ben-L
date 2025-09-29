@@ -1,0 +1,19 @@
+const readline = require('readline-sync');
+
+let name = readline.question("What is your name? ");
+console.log("Hello, " + name + "!");
+
+let null = readline.question("In JavaScript, what is a special keyword that represents the intentional absence of any value?");
+console.log("Correct! " + null + " signals that a variable has been explicitly set to have no value, rather than just being left undefined.");
+
+let array = readline.question("In JavaScript what is the name for a data type designed for storing and organizing ordered lists of data that are created using brackets []. Is it Object or Array?");
+console.log("Correct! " + array + " are perfect for tasks like managing lists, collections, and ordered sets of information.");
+
+let zero = readline.questionInt("What number is considered falsy in JavaScript?");
+console.log("Correct! " + zero + " is considered falsy.");
+
+let explicit = readline.question("What type of conversion is Boolean() an example of?");
+console.log("Correct! " + explicit + " type conversion ensures that your data is in the correct format for the task at hand.");
+
+let decimal = readline.question("If we wanted to receive a number with a decimal point in readline-sync, would we use question(), questionInt(), or questionFloat()?");
+console.log("Correct! " + decimal + " is the proper method to use to receive a floating point number from the user.");
